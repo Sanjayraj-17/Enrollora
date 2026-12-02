@@ -1,0 +1,15 @@
+global using Xunit;
+global using Moq;
+global using Microsoft.AspNetCore.Http;
+global using Microsoft.AspNetCore.Mvc;
+global using Microsoft.EntityFrameworkCore;
+global using System.Net;
+global using System.Net.Http.Headers;
+global using System.Net.Http.Json;
+global using System.Security.Claims;
+global using Enrollora.Api.Controllers;
+global using Enrollora.Api.Data;
+global using Enrollora.Api.DTOs;
+global using Enrollora.Api.Models;
+global using Enrollora.Api.Repositories;
+global using Enrollora.Api.Services;

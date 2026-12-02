@@ -2,6 +2,7 @@
 **/bin/
 **/obj/
 **/.vs/
+**/TestResults/
 
 # Angular
 **/node_modules/
